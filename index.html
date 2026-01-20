@@ -1,0 +1,1860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAWDAS PLUMBING SERVICES | Professional Plumbing Solutions</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="VAWDAS PLUMBING SERVICES: Professional plumbing, bathroom renovations, geyser installation, and emergency burst pipe repairs. Honest, efficient, reliable.">
+    <meta name="keywords" content="plumbing, bathroom renovations, geyser installation, burst pipes, emergency plumbing, plumbing services">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <style>
+        /* CSS Variables - Professional Navy/Grey Theme */
+        :root {
+            --primary-color: #1a365d;      /* Deep navy blue */
+            --secondary-color: #2d3748;    /* Dark gray */
+            --accent-color: #3182ce;       /* Professional blue */
+            --accent-light: #4299e1;       /* Light blue */
+            --light-color: #f7fafc;        /* Very light gray */
+            --dark-color: #2d3748;
+            --text-color: #4a5568;
+            --white: #ffffff;
+            --success: #38a169;            /* Green for positive */
+            --warning: #dd6b20;           /* Orange for CTAs */
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --radius: 6px;
+        }
+        
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--white);
+            overflow-x: hidden;
+            font-weight: 400;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section {
+            padding: 5rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+            font-size: 2.5rem;
+            position: relative;
+            font-weight: 700;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-color);
+            border-radius: 2px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-color);
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            font-size: 1.1rem;
+        }
+        
+        /* Header & Navigation */
+        .main-header {
+            background-color: var(--white);
+            padding: 1.2rem 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-bottom: 3px solid var(--accent-color);
+        }
+        
+        .main-header.scrolled {
+            padding: 0.8rem 0;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            color: var(--accent-color);
+            font-size: 2.2rem;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.6rem;
+            margin: 0;
+            line-height: 1.2;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        
+        .logo-text span {
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            color: var(--text-color);
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .nav-menu a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            padding: 0.5rem 0;
+            position: relative;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--accent-color);
+            transition: var(--transition);
+        }
+        
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 90vh;
+            background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(26, 54, 93, 0.9)),
+                        url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .tagline-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background-color: rgba(255, 255, 255, 0.15);
+            color: var(--white);
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            font-size: 1rem;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .hero h2 {
+            font-size: 3.2rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            color: var(--white);
+            font-weight: 700;
+        }
+        
+        .hero h2 span {
+            color: var(--accent-light);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            line-height: 1.8;
+            max-width: 600px;
+            font-weight: 400;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 1rem 2.2rem;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid var(--accent-color);
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .cta-button.secondary {
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+        
+        .cta-button.secondary:hover {
+            background-color: var(--white);
+            color: var(--primary-color);
+        }
+        
+        /* Emergency Banner */
+        .emergency-banner {
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-light));
+            color: var(--white);
+            padding: 1.8rem 0;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            box-shadow: var(--shadow);
+        }
+        
+        .emergency-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .emergency-text h3 {
+            color: var(--white);
+            margin-bottom: 0.5rem;
+            font-size: 1.6rem;
+            font-weight: 600;
+        }
+        
+        .emergency-text p {
+            opacity: 0.9;
+            font-size: 1rem;
+        }
+        
+        .emergency-phone {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 1rem 2rem;
+            border-radius: var(--radius);
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            transition: var(--transition);
+        }
+        
+        .emergency-phone:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px);
+        }
+        
+        .emergency-phone i {
+            font-size: 1.8rem;
+        }
+        
+        .phone-number {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        /* Services Section */
+        .services-section {
+            background-color: var(--light-color);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .service-card {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-color);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .service-icon i {
+            color: var(--white);
+            font-size: 2rem;
+        }
+        
+        .service-card h3 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .service-card p {
+            color: var(--text-color);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+        
+        .service-features {
+            list-style: none;
+            text-align: left;
+            margin-top: 1.5rem;
+        }
+        
+        .service-features li {
+            padding: 0.5rem 0;
+            color: var(--text-color);
+            border-bottom: 1px solid #edf2f7;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+        }
+        
+        .service-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .service-features li i {
+            color: var(--success);
+            font-size: 1rem;
+        }
+        
+        /* About Section */
+        .about-section {
+            background-color: var(--white);
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        
+        .about-images {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .about-images img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .about-images:hover img {
+            transform: scale(1.05);
+        }
+        
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 2.5rem;
+            background: linear-gradient(transparent, rgba(26, 54, 93, 0.9));
+            color: var(--white);
+        }
+        
+        .image-overlay h3 {
+            color: var(--white);
+            margin-bottom: 0.5rem;
+        }
+        
+        .about-content {
+            padding-right: 2rem;
+        }
+        
+        .about-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-color);
+        }
+        
+        .values-box {
+            background-color: var(--light-color);
+            padding: 2.5rem;
+            border-radius: var(--radius);
+            margin-top: 2rem;
+            position: relative;
+            overflow: hidden;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .values-box h3 {
+            color: var(--primary-color);
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+        }
+        
+        .value-items {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .value-item {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .value-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .value-item i {
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        
+        .value-item h4 {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .value-item p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+            color: var(--text-color);
+        }
+        
+        /* Gallery Section */
+        .gallery-section {
+            background-color: var(--light-color);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            cursor: pointer;
+            height: 250px;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(transparent, rgba(26, 54, 93, 0.85));
+            display: flex;
+            align-items: flex-end;
+            padding: 2rem;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-overlay span {
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background-color: var(--white);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+        }
+        
+        .contact-info {
+            background-color: var(--light-color);
+            padding: 3rem;
+            border-radius: var(--radius);
+            border: 1px solid #e2e8f0;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .contact-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .contact-icon i {
+            color: var(--white);
+            font-size: 1.3rem;
+        }
+        
+        .hours-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        
+        .hours-table tr {
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .hours-table td {
+            padding: 0.75rem 0;
+            color: var(--text-color);
+            font-size: 0.95rem;
+        }
+        
+        .hours-table td:first-child {
+            font-weight: 600;
+            color: var(--primary-color);
+            width: 40%;
+        }
+        
+        .contact-form {
+            background-color: var(--light-color);
+            padding: 3rem;
+            border-radius: var(--radius);
+            border: 1px solid #e2e8f0;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-form h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-form p {
+            color: var(--text-color);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 0.95rem;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 0.9rem;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--radius);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: var(--white);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 140px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-light));
+            color: var(--white);
+            border: none;
+            padding: 1rem 2.2rem;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* Footer */
+        .main-footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 4rem 0 2.5rem;
+            border-top: 4px solid var(--accent-color);
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-logo h3 {
+            color: var(--white);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .footer-logo p {
+            opacity: 0.8;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+        
+        .social-link:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+        
+        .footer-links h4 {
+            color: var(--white);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-light);
+            padding-left: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+        
+        /* Testimonials */
+        .testimonials-section {
+            background-color: var(--light-color);
+        }
+        
+        .testimonials-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-color);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 0.2rem;
+            color: var(--primary-color);
+        }
+        
+        .author-info p {
+            color: var(--text-color);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero h2 {
+                font-size: 2.8rem;
+            }
+            
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+            
+            .about-content {
+                padding-right: 0;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+            
+            .value-items {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .emergency-content {
+                justify-content: center;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-menu {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: var(--white);
+                flex-direction: column;
+                padding: 5rem 2rem;
+                transform: translateX(100%);
+                transition: var(--transition);
+                z-index: 1000;
+                box-shadow: var(--shadow-lg);
+            }
+            
+            .nav-menu.active {
+                display: flex;
+                transform: translateX(0);
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .cta-button {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section {
+                padding: 4rem 0;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .value-items {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info, .contact-form {
+                padding: 2.5rem;
+            }
+            
+            .emergency-phone {
+                flex-direction: column;
+                gap: 0.8rem;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .tagline-badge {
+                font-size: 0.9rem;
+                padding: 0.7rem 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .phone-number {
+                font-size: 1.4rem;
+            }
+            
+            .emergency-text h3 {
+                font-size: 1.4rem;
+            }
+            
+            .footer-content {
+                gap: 3rem;
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .slide-in {
+            animation: slideIn 0.8s ease-out forwards;
+        }
+        
+        /* Loading States */
+        .loading {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .loaded {
+            opacity: 1;
+            transform: translateY(0);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+        
+        .mb-1 { margin-bottom: 1rem; }
+        .mb-2 { margin-bottom: 2rem; }
+        .mb-3 { margin-bottom: 3rem; }
+        
+        .mt-1 { margin-top: 1rem; }
+        .mt-2 { margin-top: 2rem; }
+        .mt-3 { margin-top: 3rem; }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <i class="fas fa-tools logo-icon"></i>
+                    <div class="logo-text">
+                        <h1>VAWDAS PLUMBING</h1>
+                        <span>Professional Services</span>
+                    </div>
+                </a>
+                
+                <nav class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#gallery" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <div class="tagline-badge">
+                    <i class="fas fa-shield-alt"></i> HONEST • EFFICIENT • RELIABLE
+                </div>
+                <h2>Professional <span>Plumbing Solutions</span> You Can Trust</h2>
+                <p>VAWDAS PLUMBING SERVICES offers expert plumbing solutions with over 15 years of experience. From emergency repairs to complete renovations, we deliver quality workmanship and exceptional service.</p>
+                
+                <div class="cta-buttons">
+                    <a href="tel:0639402591" class="cta-button">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/27639402591" class="cta-button secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        <div class="container">
+            <div class="emergency-content">
+                <div class="emergency-text">
+                    <h3>24/7 Emergency Plumbing Services</h3>
+                    <p>Burst pipes, leaking geysers, or blocked drains - we respond immediately</p>
+                </div>
+                <a href="tel:0639402591" class="emergency-phone">
+                    <i class="fas fa-phone-volume"></i>
+                    <div>
+                        <div class="phone-number">063 940 2591</div>
+                        <div>CALL / WHATSAPP</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Professional Services</h2>
+            <p class="section-subtitle">We provide comprehensive plumbing solutions for residential and commercial properties, ensuring quality workmanship and lasting results.</p>
+            
+            <div class="services-grid">
+                <!-- General Plumbing -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>General Plumbing</h3>
+                    <p>Comprehensive plumbing solutions for all your needs. From minor repairs to major installations, we handle it all with precision.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Leak detection & repair</li>
+                        <li><i class="fas fa-check-circle"></i> Pipe installation & replacement</li>
+                        <li><i class="fas fa-check-circle"></i> Drain cleaning & unblocking</li>
+                        <li><i class="fas fa-check-circle"></i> Toilet & tap repairs</li>
+                    </ul>
+                </div>
+                
+                <!-- Bathroom Renovations -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-bath"></i>
+                    </div>
+                    <h3>Bathroom Renovations</h3>
+                    <p>Transform your bathroom with our expert renovation services. From design to completion, we deliver beautiful, functional spaces.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Complete bathroom makeovers</li>
+                        <li><i class="fas fa-check-circle"></i> Shower & bath installations</li>
+                        <li><i class="fas fa-check-circle"></i> Tiling & waterproofing</li>
+                        <li><i class="fas fa-check-circle"></i> Vanity & fixture installation</li>
+                    </ul>
+                </div>
+                
+                <!-- Geyser Installation -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Geyser Installation</h3>
+                    <p>Professional geyser installation, repair, and maintenance for optimal hot water supply and energy efficiency.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> New geyser installations</li>
+                        <li><i class="fas fa-check-circle"></i> Geyser repairs & replacements</li>
+                        <li><i class="fas fa-check-circle"></i> Pressure valve installations</li>
+                        <li><i class="fas fa-check-circle"></i> Energy-efficient solutions</li>
+                    </ul>
+                </div>
+                
+                <!-- Burst Pipes -->
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Emergency Services</h3>
+                    <p>24/7 emergency response for burst pipes and water leaks to prevent property damage and restore function immediately.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Emergency leak repairs</li>
+                        <li><i class="fas fa-check-circle"></i> Pipe replacement</li>
+                        <li><i class="fas fa-check-circle"></i> Water damage prevention</li>
+                        <li><i class="fas fa-check-circle"></i> Immediate response</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About VAWDAS Plumbing</h2>
+            <p class="section-subtitle">With over 15 years of industry experience, we've built a reputation for reliability, quality workmanship, and exceptional customer service.</p>
+            
+            <div class="about-grid">
+                <div class="about-images slide-in">
+                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="VAWDAS Plumbing Professional Team" loading="lazy">
+                    <div class="image-overlay">
+                        <h3>Quality Workmanship</h3>
+                        <p>Professional plumbing solutions since 2008</p>
+                    </div>
+                </div>
+                
+                <div class="about-content fade-in">
+                    <p>VAWDAS PLUMBING SERVICES is a trusted plumbing company dedicated to providing exceptional service and quality workmanship for all your plumbing needs. Our team of certified plumbers brings years of experience and technical expertise to every project.</p>
+                    
+                    <p>We specialize in both residential and commercial plumbing services, from emergency repairs to complete renovation projects. Our commitment to using only quality materials and following industry best practices ensures lasting solutions for our clients.</p>
+                    
+                    <p>Customer satisfaction is our top priority. We provide transparent pricing, clear communication, and reliable service from start to finish. When you choose VAWDAS, you choose peace of mind.</p>
+                    
+                    <div class="values-box">
+                        <h3><i class="fas fa-star"></i> Our Core Values</h3>
+                        <div class="value-items">
+                            <div class="value-item">
+                                <i class="fas fa-handshake"></i>
+                                <h4>Integrity</h4>
+                                <p>Transparent pricing & honest advice</p>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-bolt"></i>
+                                <h4>Excellence</h4>
+                                <p>Quality workmanship & attention to detail</p>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <h4>Reliability</h4>
+                                <p>Dependable service you can trust</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Project Gallery</h2>
+            <p class="section-subtitle">View some of our recent plumbing projects and installations. Quality workmanship speaks for itself.</p>
+            
+            <div class="gallery-grid">
+                <!-- Use Unsplash professional plumbing images as backups -->
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Professional Plumbing Installation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Professional Plumbing Installation</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bathroom Renovation Project" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Bathroom Renovation Project</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Geyser Installation Service" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Geyser Installation Service</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1607472586986-57847bb43e3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Emergency Pipe Repair" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Emergency Pipe Repair</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <p class="section-subtitle">What our clients say about our plumbing services</p>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"VAWDAS Plumbing resolved our burst pipe emergency at 2 AM on a Sunday. Professional, efficient, and reasonably priced. Highly recommend their services!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Durban North Resident</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Our bathroom renovation was completed on time and within budget. The attention to detail and quality of work exceeded our expectations. Will definitely use them again."</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Michael Roberts</h4>
+                            <p>Commercial Property Manager</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Get in touch for a free quote or emergency service</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Contact Information</h3>
+                            <p><strong>Phone:</strong> <a href="tel:0639402591" style="color: var(--accent-color); font-weight: 600; text-decoration: none;">063 940 2591</a></p>
+                            <p><strong>WhatsApp:</strong> <a href="https://wa.me/27639402591" style="color: var(--success); font-weight: 600; text-decoration: none;">063 940 2591</a></p>
+                            <p><strong>Email:</strong> contact@vawdasplumbing.co.za</p>
+                            <p><strong>Emergency:</strong> Available 24/7</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Service Hours</h3>
+                            <table class="hours-table">
+                                <tr>
+                                    <td>Monday - Friday:</td>
+                                    <td>7:00 AM - 7:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Saturday:</td>
+                                    <td>8:00 AM - 5:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Sunday & Holidays:</td>
+                                    <td>Emergency Only</td>
+                                </tr>
+                                <tr>
+                                    <td>Emergency Services:</td>
+                                    <td>24/7 Available</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Service Areas</h3>
+                            <p>We proudly serve Durban and surrounding areas including Umhlanga, Ballito, Westville, Pinetown, and the North & South Coasts.</p>
+                            
+                            <div class="social-links">
+                                <a href="tel:0639402591" class="social-link" title="Call">
+                                    <i class="fas fa-phone"></i>
+                                </a>
+                                <a href="https://wa.me/27639402591" class="social-link" title="WhatsApp" target="_blank">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                                <a href="mailto:contact@vawdasplumbing.co.za" class="social-link" title="Email">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in">
+                    <h3>Request a Free Quote</h3>
+                    <p>Fill out the form below and we'll get back to you within 2 hours during business hours.</p>
+                    
+                    <form id="quoteForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" required placeholder="Your Name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" required placeholder="063 940 2591">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Needed *</label>
+                            <select id="service" class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="general-plumbing">General Plumbing</option>
+                                <option value="bathroom-renovation">Bathroom Renovation</option>
+                                <option value="geyser-installation">Geyser Installation/Repair</option>
+                                <option value="burst-pipes">Burst Pipes / Emergency</option>
+                                <option value="other">Other Plumbing Service</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" class="form-control" placeholder="Please describe your plumbing issue or project..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Quote Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>VAWDAS PLUMBING SERVICES</h3>
+                    <p>Professional plumbing solutions with integrity, excellence, and reliability. Your trusted partner for all plumbing needs in Durban and surrounding areas.</p>
+                    <div class="social-links">
+                        <a href="tel:0639402591" class="social-link" title="Call">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                        <a href="https://wa.me/27639402591" class="social-link" title="WhatsApp" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:contact@vawdasplumbing.co.za" class="social-link" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Project Gallery</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#services"><i class="fas fa-wrench"></i> General Plumbing</a></li>
+                        <li><a href="#services"><i class="fas fa-bath"></i> Bathroom Renovations</a></li>
+                        <li><a href="#services"><i class="fas fa-fire"></i> Geyser Installation</a></li>
+                        <li><a href="#services"><i class="fas fa-exclamation-triangle"></i> Emergency Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li style="color: rgba(255,255,255,0.8); display: flex; align-items: center; gap: 10px; margin-bottom: 1rem;">
+                            <i class="fas fa-phone" style="color: var(--accent-light);"></i>
+                            <div>
+                                <div style="font-weight: 600;">063 940 2591</div>
+                                <div style="font-size: 0.9rem;">Call / WhatsApp</div>
+                            </div>
+                        </li>
+                        <li style="color: rgba(255,255,255,0.8); display: flex; align-items: center; gap: 10px; margin-bottom: 1rem;">
+                            <i class="fas fa-clock" style="color: var(--accent-light);"></i>
+                            <div>
+                                <div style="font-weight: 600;">24/7 Emergency</div>
+                                <div style="font-size: 0.9rem;">Available Anytime</div>
+                            </div>
+                        </li>
+                        <li style="color: rgba(255,255,255,0.8); display: flex; align-items: center; gap: 10px; margin-bottom: 1rem;">
+                            <i class="fas fa-map-marker-alt" style="color: var(--accent-light);"></i>
+                            <div>
+                                <div style="font-weight: 600;">Service Areas</div>
+                                <div style="font-size: 0.9rem;">Durban & Surrounds</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> VAWDAS PLUMBING SERVICES. All rights reserved.</p>
+                <p style="margin-top: 0.5rem;">Professional Plumbing Solutions | Licensed & Insured | 24/7 Emergency Services</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script>
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.getElementById('navMenu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                this.innerHTML = navMenu.classList.contains('active') 
+                    ? '<i class="fas fa-times"></i>' 
+                    : '<i class="fas fa-bars"></i>';
+            });
+            
+            // Close mobile menu when clicking links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+            
+            // Header scroll effect
+            const mainHeader = document.getElementById('mainHeader');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    mainHeader.classList.add('scrolled');
+                } else {
+                    mainHeader.classList.remove('scrolled');
+                }
+            });
+            
+            // Active navigation on scroll
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('section');
+                const navLinks = document.querySelectorAll('.nav-link');
+                
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (window.scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+            
+            // Set current year in footer
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    
+                    if (href === '#') return;
+                    
+                    e.preventDefault();
+                    const targetElement = document.querySelector(href);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Form submission
+            const quoteForm = document.getElementById('quoteForm');
+            quoteForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form data
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const service = document.getElementById('service').value;
+                const message = document.getElementById('message').value;
+                
+                // Service labels for display
+                const serviceLabels = {
+                    'general-plumbing': 'General Plumbing',
+                    'bathroom-renovation': 'Bathroom Renovation',
+                    'geyser-installation': 'Geyser Installation/Repair',
+                    'burst-pipes': 'Burst Pipes / Emergency',
+                    'other': 'Other Plumbing Service'
+                };
+                
+                // Create WhatsApp message
+                const whatsappMessage = `Hi, I'd like a quote for plumbing services:%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Service:* ${serviceLabels[service] || service}%0A*Details:* ${message || 'No additional details provided'}`;
+                
+                // Open WhatsApp with pre-filled message
+                window.open(`https://wa.me/27639402591?text=${whatsappMessage}`, '_blank');
+                
+                // Reset form
+                quoteForm.reset();
+            });
+            
+            // Fade in animation on scroll
+            const fadeElements = document.querySelectorAll('.fade-in, .slide-in');
+            const fadeOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const fadeObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('loaded');
+                        fadeObserver.unobserve(entry.target);
+                    }
+                });
+            }, fadeOptions);
+            
+            fadeElements.forEach(element => {
+                element.classList.add('loading');
+                fadeObserver.observe(element);
+            });
+            
+            // Image fallback for broken images
+            document.querySelectorAll('img').forEach(img => {
+                img.addEventListener('error', function() {
+                    // Replace with Unsplash placeholder based on category
+                    const alt = this.alt.toLowerCase();
+                    if (alt.includes('plumbing')) {
+                        this.src = 'https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80';
+                    } else if (alt.includes('bathroom')) {
+                        this.src = 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80';
+                    } else if (alt.includes('geyser')) {
+                        this.src = 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80';
+                    } else {
+                        this.src = 'https://images.unsplash.com/photo-1607472586986-57847bb43e3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80';
+                    }
+                });
+            });
+            
+            // Add loading animation to images
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                img.addEventListener('load', function() {
+                    this.style.opacity = '1';
+                });
+                img.style.opacity = '0';
+                img.style.transition = 'opacity 0.5s ease';
+            });
+            
+            // Add scroll to top button
+            const scrollToTopBtn = document.createElement('button');
+            scrollToTopBtn.innerHTML = '<i class="fas fa-chevron-up"></i>';
+            scrollToTopBtn.style.cssText = `
+                position: fixed;
+                bottom: 30px;
+                right: 30px;
+                width: 50px;
+                height: 50px;
+                background: var(--accent-color);
+                color: var(--white);
+                border: none;
+                border-radius: 50%;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.2rem;
+                box-shadow: var(--shadow-lg);
+                transition: var(--transition);
+                z-index: 100;
+                opacity: 0;
+                transform: translateY(20px);
+            `;
+            
+            document.body.appendChild(scrollToTopBtn);
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 500) {
+                    scrollToTopBtn.style.opacity = '1';
+                    scrollToTopBtn.style.transform = 'translateY(0)';
+                } else {
+                    scrollToTopBtn.style.opacity = '0';
+                    scrollToTopBtn.style.transform = 'translateY(20px)';
+                }
+            });
+            
+            scrollToTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Emergency phone animation
+            const emergencyPhone = document.querySelector('.emergency-phone');
+            if (emergencyPhone) {
+                setInterval(() => {
+                    emergencyPhone.style.transform = 'scale(1.02)';
+                    setTimeout(() => {
+                        emergencyPhone.style.transform = 'scale(1)';
+                    }, 500);
+                }, 4000);
+            }
+            
+            // Auto-update current status
+            function updateCurrentStatus() {
+                const now = new Date();
+                const hours = now.getHours();
+                const isWeekend = now.getDay() === 0 || now.getDay() === 6;
+                const statusElement = document.querySelector('.emergency-text p');
+                
+                if (statusElement) {
+                    if (hours >= 7 && hours < 19 && !isWeekend) {
+                        statusElement.innerHTML = "Burst pipes, leaking geysers, or blocked drains - we respond immediately";
+                    } else if (hours >= 19 && hours < 22) {
+                        statusElement.innerHTML = "Evening emergencies? We're still available to help!";
+                    } else {
+                        statusElement.innerHTML = "24/7 Emergency Plumbing Services - Available anytime, day or night";
+                    }
+                }
+            }
+            
+            updateCurrentStatus();
+            setInterval(updateCurrentStatus, 60000); // Update every minute
+            
+            // Add image gallery lightbox functionality
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            galleryItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const imgSrc = this.querySelector('img').src;
+                    const imgAlt = this.querySelector('img').alt;
+                    
+                    // Create lightbox
+                    const lightbox = document.createElement('div');
+                    lightbox.style.cssText = `
+                        position: fixed;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        background: rgba(0,0,0,0.9);
+                        z-index: 2000;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        opacity: 0;
+                        transition: opacity 0.3s ease;
+                    `;
+                    
+                    const lightboxImg = document.createElement('img');
+                    lightboxImg.src = imgSrc;
+                    lightboxImg.alt = imgAlt;
+                    lightboxImg.style.cssText = `
+                        max-width: 90%;
+                        max-height: 90%;
+                        border-radius: 4px;
+                        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+                        transform: scale(0.9);
+                        transition: transform 0.3s ease;
+                    `;
+                    
+                    const closeBtn = document.createElement('button');
+                    closeBtn.innerHTML = '×';
+                    closeBtn.style.cssText = `
+                        position: absolute;
+                        top: 20px;
+                        right: 20px;
+                        background: none;
+                        border: none;
+                        color: white;
+                        font-size: 3rem;
+                        cursor: pointer;
+                        z-index: 2001;
+                    `;
+                    
+                    lightbox.appendChild(lightboxImg);
+                    lightbox.appendChild(closeBtn);
+                    document.body.appendChild(lightbox);
+                    
+                    // Prevent scrolling when lightbox is open
+                    document.body.style.overflow = 'hidden';
+                    
+                    // Animate in
+                    setTimeout(() => {
+                        lightbox.style.opacity = '1';
+                        lightboxImg.style.transform = 'scale(1)';
+                    }, 10);
+                    
+                    // Close lightbox
+                    closeBtn.addEventListener('click', function() {
+                        lightbox.style.opacity = '0';
+                        lightboxImg.style.transform = 'scale(0.9)';
+                        setTimeout(() => {
+                            document.body.removeChild(lightbox);
+                            document.body.style.overflow = 'auto';
+                        }, 300);
+                    });
+                    
+                    // Close when clicking outside image
+                    lightbox.addEventListener('click', function(e) {
+                        if (e.target === lightbox) {
+                            closeBtn.click();
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
